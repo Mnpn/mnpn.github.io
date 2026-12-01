@@ -1,12 +1,12 @@
 /** @type {import("prettier").Config} */
 const config = {
 	useTabs: true,
-	singleQuote: true,
-	trailingComma: 'none',
+	singleQuote: false,
+	trailingComma: "none",
 	printWidth: 100,
-	plugins: ['prettier-plugin-svelte', '@mdsvex/prettier-plugin', 'prettier-plugin-tailwindcss'],
-	overrides: [{ files: '*.svelte', options: { parser: 'svelte' } }],
-	tailwindStylesheet: './src/routes/layout.css'
+	plugins: ["prettier-plugin-svelte", "@mdsvex/prettier-plugin", "prettier-plugin-tailwindcss"],
+	overrides: [{ files: "*.svelte", options: { parser: "svelte" } }],
+	tailwindStylesheet: "./src/routes/layout.css"
 };
 
 export default config;

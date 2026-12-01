@@ -1,2 +1,64 @@
-@import 'tailwindcss';
-@plugin '@tailwindcss/typography';
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@import "@fontsource/fira-sans-extra-condensed/400.css";
+@import "@fontsource/fira-sans-extra-condensed/400-italic.css";
+@import "@fontsource/fira-sans-extra-condensed/700.css";
+
+@theme {
+	--font-sans: "Fira Sans Extra Condensed", ui-sans-serif, system-ui, sans-serif;
+
+	--color-miku-teal: #39c5bb;
+	--color-miku-pink: #e12885;
+}
+
+@layer base {
+	h1 {
+		font-size: var(--text-5xl);
+		line-height: var(--text-5xl--line-height);
+	}
+	h2 {
+		font-size: var(--text-4xl);
+		line-height: var(--text-4xl--line-height);
+	}
+	h3 {
+		font-size: var(--text-3xl);
+		line-height: var(--text-3xl--line-height);
+	}
+	h4 {
+		font-size: var(--text-2xl);
+		line-height: var(--text-2xl--line-height);
+	}
+	h5 {
+		font-size: var(--text-xl);
+		line-height: var(--text-xl--line-height);
+	}
+	h6 {
+		font-size: var(--text-lg);
+		line-height: var(--text-lg--line-height);
+	}
+
+	a {
+		color: var(--color-miku-teal);
+		text-decoration-line: underline;
+		/* text-underline-offset: 0.2em; */
+	}
+	a:hover {
+		color: var(--color-miku-pink);
+	}
+}
+
+.dot-grid {
+	position: relative;
+	isolation: isolate;
+}
+.dot-grid::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background-image: radial-gradient(rgba(100, 116, 139, 0.5) 1.5px, rgb(24, 49, 63) 0);
+	background-size: 30px 30px;
+	mask-image: linear-gradient(to bottom, #141414 0, #00000011 30vh, transparent 50vh);
+}

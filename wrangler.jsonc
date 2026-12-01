@@ -2,12 +2,5 @@
 	"$schema": "./node_modules/wrangler/config-schema.json",
 	"name": "website-vnext",
 	"compatibility_date": "2026-11-28",
-	"compatibility_flags": ["nodejs_als"],
-	"main": ".svelte-kit/cloudflare/_worker.js",
-	"assets": {
-		"binding": "ASSETS",
-		"directory": ".svelte-kit/cloudflare"
-	},
-	"workers_dev": true,
-	"preview_urls": true
+	"pages_build_output_dir": "./build"
 }

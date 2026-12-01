@@ -1,0 +1,3 @@
+[submodule "static/assets/external"]
+	path = static/assets/external
+	url = https://github.com/Mnpn/other-assets.git
