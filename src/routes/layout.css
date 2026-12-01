@@ -10,6 +10,7 @@
 
 	--color-miku-teal: #39c5bb;
 	--color-miku-pink: #e12885;
+	--color-subtle: var(--color-stone-300);
 }
 
 @layer base {
@@ -58,7 +59,25 @@
 	inset: 0;
 	z-index: -1;
 	pointer-events: none;
-	background-image: radial-gradient(rgba(100, 116, 139, 0.5) 1.5px, rgb(24, 49, 63) 0);
+	background-image: radial-gradient(
+		rgba(22, 193, 235, 0.5) 1.5px,
+		color-mix(var(--color-miku-teal) 10%, transparent 90%) 0
+	);
 	background-size: 30px 30px;
+	/* Anchored top-right for the "01" to align regardless of size */
+	background-position: right top;
 	mask-image: linear-gradient(to bottom, #141414 0, #00000011 30vh, transparent 50vh);
+}
+
+/* The 3x5 dot "01" */
+.dot-grid::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background-color: var(--color-miku-pink);
+	opacity: 0.6;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='210' height='150'%3E%3Cpath stroke='black' stroke-width='4' stroke-linecap='round' d='M15 15h0M45 15h0M75 15h0M165 15h0M15 45h0M75 45h0M135 45h0M165 45h0M15 75h0M75 75h0M165 75h0M15 105h0M75 105h0M165 105h0M15 135h0M45 135h0M75 135h0M135 135h0M165 135h0M195 135h0'/%3E%3C/svg%3E")
+		no-repeat right 30px top 30px / 210px 150px;
 }

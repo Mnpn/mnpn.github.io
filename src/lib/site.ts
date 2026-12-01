@@ -2,14 +2,20 @@ export type Link = { title: string; url: string; description?: string };
 export type Project = { name: string; url: string; description: string; language?: string };
 
 export const sites: Link[] = [
-	{ title: "share.mnpn.dev", url: "https://share.mnpn.dev", description: "Shared files" },
-	{ title: "git.mnpn.dev", url: "https://git.mnpn.dev", description: "Git hosting" },
-	{ title: "rfa.mnpn.dev", url: "https://rfa.mnpn.dev", description: "RSS feeds for AniList" }
+	{
+		title: "rfa.mnpn.dev",
+		url: "https://rfa.mnpn.dev",
+		description: "RSS feed generator for AniList"
+	},
+	{ title: "git.mnpn.dev", url: "https://git.mnpn.dev", description: "Personal source code" },
+	{ title: "ig.mnpn.dev", url: "https://ig.mnpn.dev", description: "Discord Instagram embedder" },
+	{ title: "share.mnpn.dev", url: "https://share.mnpn.dev", description: "Shared files" }
 ];
 
 export const contact: Link[] = [
 	{ title: "E-mail", url: "mailto:martin@mnpn.dev", description: "martin@mnpn.dev" },
 	{ title: "GitHub", url: "https://github.com/Mnpn", description: "@Mnpn" },
+	{ title: "Bluesky", url: "https://bsky.app/profile/mnpn.dev", description: "@mnpn.dev" },
 	{ title: "Mastodon", url: "https://mstdn.jp/@mnpn", description: "@mnpn@mstdn.jp" },
 	{ title: "AniList", url: "https://anilist.co/user/Mnpn", description: "Mnpn" }
 ];
@@ -44,5 +50,17 @@ export const projects: Project[] = [
 		url: "https://github.com/ish-app/ish.app",
 		language: "HTML",
 		description: "The website for iSH, the Linux shell for iOS"
+	},
+	{
+		name: "mnpn.dev",
+		url: "https://github.com/Mnpn/Website",
+		language: "HTML",
+		description: "Does this website count?"
+	},
+	{
+		name: "share.mnpn.dev",
+		url: "https://github.com/Mnpn/Website",
+		language: "JavaScript",
+		description: "nginx auto/fancyindex theme for share.mnpn.dev"
 	}
 ];

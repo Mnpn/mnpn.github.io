@@ -12,7 +12,13 @@ import adapter from "@sveltejs/adapter-static";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { defineConfig } from "vite";
 
+const now = new Date();
+const day = now.getDate();
+const suffix = ((day < 11 || day > 13) && ["th", "st", "nd", "rd"][day % 10]) || "th";
+const buildDate = `${now.toLocaleString("en-US", { month: "long" })} ${day}${suffix}, ${now.getFullYear()}`;
+
 export default defineConfig({
+	define: { __BUILD_DATE__: JSON.stringify(buildDate) },
 	plugins: [
 		mdsvex({
 			heading_ids: true,
