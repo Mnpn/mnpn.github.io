@@ -2,6 +2,7 @@
 	"name": "website-vnext",
 	"version": "0.0.1",
 	"private": true,
+	"packageManager": "pnpm@12.23.0",
 	"type": "module",
 	"imports": {
 		"#lib": "./src/lib/index.js",

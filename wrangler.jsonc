@@ -2,7 +2,6 @@
 	"$schema": "./node_modules/wrangler/config-schema.json",
 	"name": "website-vnext",
 	"compatibility_date": "2026-12-01",
-	"pages_build_output_dir": "./build",
 	"assets": {
 		"directory": "./build"
 	}
