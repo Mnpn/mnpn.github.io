@@ -64,7 +64,7 @@
 
 	/* place next to title in <md size */
 	@media (width < 48rem) {
-		.ties {
+		.container {
 			position: absolute;
 		}
 		.tie {
